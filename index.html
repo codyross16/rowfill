@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RowFill – Fill web forms from Excel &amp; Google Sheets rows</title>
+<meta name="description" content="RowFill is a Chrome extension that pastes spreadsheet rows straight into web forms, one row at a time. 100% local, no account, no uploads.">
+<link rel="icon" href="icon-128.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="nav">
+  <a class="logo" href="#"><img src="icon-128.png" width="32" height="32" alt=""> RowFill</a>
+  <nav><a href="#features">Features</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a><a href="privacy.html">Privacy</a></nav>
+</header>
+
+<section class="hero">
+  <div>
+    <h1>Stop retyping spreadsheet rows into web forms.</h1>
+    <p class="lead">Copy rows from Excel or Google Sheets, click RowFill, and fill the whole form in one click. Move to the next row, review, submit. Everything stays in your browser.</p>
+    <!-- Store listing URL goes here once RowFill is published on the Chrome Web Store -->
+    <a class="btn primary" id="install" href="#" data-store-link>Add to Chrome — Free</a>
+    <a class="btn ghost" href="#pricing">See Pro</a>
+    <p class="note">Free plan: 15 fills per day. No sign-up. No tracking.</p>
+  </div>
+  <div class="mock" aria-hidden="true">
+    <div class="bar">RowFill · 3 rows · header row detected</div>
+    <div class="body">
+      <table>
+        <tr><th>First name</th><th>Email</th><th>Country</th></tr>
+        <tr class="hl"><td>Ada</td><td>ada@example.com</td><td>United States</td></tr>
+        <tr><td>Grace</td><td>grace@example.com</td><td>Canada</td></tr>
+        <tr><td>Alan</td><td>alan@example.com</td><td>Mexico</td></tr>
+      </table>
+      <div>
+        <label>First name</label><input value="Ada" readonly>
+        <label>Email</label><input value="ada@example.com" readonly>
+        <label>Country</label><input value="United States" readonly>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="how">
+  <h2>Three steps</h2>
+  <p class="sub">No field mapping required for most forms.</p>
+  <div class="steps">
+    <div class="step"><h3>Copy your rows</h3><p>Select cells in Excel, Google Sheets or Numbers and copy, or upload a CSV file.</p></div>
+    <div class="step"><h3>Open the form</h3><p>Go to the web form and click the RowFill icon. Pick the row you want.</p></div>
+    <div class="step"><h3>Fill &amp; review</h3><p>Click “Fill selected row”. RowFill matches columns to fields by header or by order, highlights what it filled, and moves to the next row.</p></div>
+  </div>
+</section>
+
+<section id="features">
+  <h2>Built for repetitive data entry</h2>
+  <p class="sub">CRM records, vendor portals, registrations, listings, QA test data.</p>
+  <div class="grid">
+    <div class="feat"><h3>Paste straight from Excel / Sheets</h3><p>Tab-separated clipboard data, CSV and semicolon CSV are detected automatically, including quoted commas and multi-line cells.</p></div>
+    <div class="feat"><h3>Smart field matching</h3><p>Matches column headers to labels, placeholders and field names, or fills fields in page order when there is no header.</p></div>
+    <div class="feat"><h3>Handles real form controls</h3><p>Text, email, number, date, dropdowns, radio buttons, checkboxes, textareas and content-editable fields. Works with React-style forms.</p></div>
+    <div class="feat"><h3>Review before submit</h3><p>Every filled field is highlighted and nothing is submitted unless you choose to (auto-submit is Pro).</p></div>
+    <div class="feat"><h3>Adjust the mapping</h3><p>Scan the page to see which column goes to which field and change or skip any field. Pro remembers mappings per website.</p></div>
+    <div class="feat"><h3>Private by design</h3><p>Your spreadsheet never leaves your computer. No servers, no analytics, no account. Minimal permissions.</p></div>
+  </div>
+</section>
+
+<section id="pricing" class="pricing">
+  <h2>Simple pricing</h2>
+  <p class="sub">Start free. Upgrade when you fill forms every day.</p>
+  <div class="plans">
+    <div class="plan">
+      <h3>Free</h3>
+      <div class="price">$0</div>
+      <ul><li>15 row fills per day</li><li>Paste from Excel / Sheets or upload CSV</li><li>Header matching and field-order modes</li><li>Adjustable mapping</li></ul>
+      <a class="btn ghost" style="margin-left:0" href="#" data-store-link>Add to Chrome</a>
+    </div>
+    <div class="plan pro">
+      <h3>Pro</h3>
+      <div class="price">$9 <small>/ month</small></div>
+      <p class="note" style="margin-top:-6px">or $72 / year</p>
+      <ul><li>Unlimited fills</li><li>Batch fill: every remaining row automatically</li><li>Optional auto-submit after each row</li><li>Saved field mappings per website</li><li>Cancel anytime</li></ul>
+      <a class="btn primary" href="#install">Get Pro</a>
+      <p class="note">Install RowFill, then open the RowFill popup and click “Upgrade to Pro” to choose $9/month or $72/year. Checkout is handled securely by ExtensionPay and Stripe. Already paid? Use “Already paid? Restore / manage subscription” in the popup.</p>
+    </div>
+  </div>
+</section>
+
+<section id="faq" class="faq">
+  <h2>FAQ</h2>
+  <details><summary>Does my spreadsheet get uploaded anywhere?</summary><p>No. RowFill parses and fills entirely inside Chrome on your computer. It makes no network requests with your data.</p></details>
+  <details><summary>Do I need to upload an Excel file?</summary><p>No. Just copy the rows in Excel or Google Sheets and paste them into RowFill. You can also upload a .csv file.</p></details>
+  <details><summary>What if my column names don't match the form?</summary><p>Click “Scan page fields” and choose which column goes into each field, or switch to field-order mode.</p></details>
+  <details><summary>Will it submit forms automatically?</summary><p>Not by default. You review each filled form and submit it yourself. Pro can optionally click Submit after filling.</p></details>
+  <details><summary>Which pages can't extensions access?</summary><p>Chrome blocks all extensions on chrome:// pages, the Chrome Web Store and the built-in PDF viewer.</p></details>
+</section>
+
+<footer>
+  <span>© 2026 RowFill. Cody Ross</span>
+  <span><a href="privacy.html">Privacy Policy</a> · Contact: <a href="mailto:rowfill.support@gmail.com">rowfill.support@gmail.com</a></span>
+</footer>
+</body>
+</html>
