@@ -15,29 +15,30 @@
 </header>
 <main class="policy">
   <h1>RowFill Privacy Policy</h1>
-  <p><em>Last updated: December 19, 2026</em></p>
-  <p>RowFill (“the extension”) is a Chrome extension that fills web forms with rows copied from a spreadsheet. This policy explains what data the extension handles.</p>
+  <p><em>Last updated: December 20, 2026</em></p>
+  <p>RowFill (“the extension”) is a Chrome extension that fills web forms with rows copied from a spreadsheet, and can optionally attach a resume or cover letter file you choose on your device. This policy explains what data the extension handles.</p>
 
   <h2>Summary</h2>
   <ul>
     <li>All processing happens locally in your browser.</li>
-    <li>RowFill does not collect, transmit, sell or share any personal data or spreadsheet data.</li>
+    <li>RowFill does not collect, transmit, sell or share any personal data, spreadsheet data, or chosen files.</li>
     <li>RowFill contains no analytics, advertising, or tracking code.</li>
     <li>No account or sign-up is required.</li>
   </ul>
 
   <h2>Data stored on your device</h2>
-  <p>To provide its features, RowFill stores the following in Chrome’s local extension storage (<code>chrome.storage.local</code>) on your own computer:</p>
+  <p>To provide its features, RowFill stores the following locally in your browser on your own computer (using <code>chrome.storage.local</code> and browser <code>IndexedDB</code>):</p>
   <ul>
     <li>The spreadsheet text you last pasted or uploaded, and the currently selected row.</li>
+    <li>Any resume or cover letter file you choose to save for job applications (stored locally in <code>IndexedDB</code> so you do not have to re-select it for each form).</li>
     <li>Your settings (fill mode, header-row option).</li>
     <li>A daily counter of how many fills you used on the free plan.</li>
     <li>Whether Pro is active, and (Pro) saved field mappings per website.</li>
   </ul>
-  <p>This data never leaves your device. You can delete it at any time with the “Clear” button in the extension, by clearing extension storage, or by uninstalling RowFill.</p>
+  <p>This data never leaves your device. You can delete spreadsheet rows with the “Clear” button, remove saved resume or cover letter files individually in More options, clear extension storage, or uninstall RowFill.</p>
 
   <h2>Website content</h2>
-  <p>When you click “Scan page fields” or “Fill selected row”, RowFill reads the form fields on the current tab (their labels, types and options) so it can place your values correctly, and writes your spreadsheet values into those fields. This happens only after you click, only on the active tab, and only in your browser. Page content is not stored or transmitted.</p>
+  <p>When you turn on “Fill form”, click “Fill next row”, or click “Scan page fields” / “Fill selected row”, RowFill reads the form fields on the current tab (their labels, types and options) so it can place your values correctly, writes your spreadsheet values into those fields, and attaches any chosen resume or cover letter file only to matching upload fields on that page. This happens only after you click, only on the active tab, and only in your browser. Page content is not stored or transmitted.</p>
 
   <h2>Permissions</h2>
   <ul>
@@ -48,7 +49,7 @@
 
   <h2>Payments</h2>
   <p>If you upgrade to Pro, payment is handled by a third-party payment processor (for example Stripe, via ExtensionPay). RowFill itself does not receive or store your card details. The processor’s own privacy policy applies to payment information. The extension only stores whether your purchase is active.</p>
-  <p>To check or restore your Pro status, and to open the checkout or restore page when you click “Upgrade to Pro” or “Already paid? Restore / manage subscription”, RowFill contacts ExtensionPay (https://extensionpay.com). This uses an anonymous purchase key stored by the extension. Your spreadsheet data and the contents of web pages are never sent.</p>
+  <p>To check or restore your Pro status, and to open the checkout or restore page when you click “Upgrade to Pro” or “Already paid? Restore / manage subscription”, RowFill contacts ExtensionPay (https://extensionpay.com). This uses an anonymous purchase key stored by the extension. Your spreadsheet data, chosen files, and the contents of web pages are never sent.</p>
 
   <h2>Limited Use</h2>
   <p>RowFill’s use of information complies with the Chrome Web Store User Data Policy, including the Limited Use requirements.</p>
